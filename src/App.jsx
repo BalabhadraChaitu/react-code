@@ -10,6 +10,7 @@ export default function App() {
     <div>
       <Navbar/>
       {/* <AddDoctor/> */}
+      {/* Doctors logic */}
       <Patients/>
       {/* <Doctors/> */}
       {/* <DoctorCard name='ram' age='35' gender='male' specialization='heart'/>
